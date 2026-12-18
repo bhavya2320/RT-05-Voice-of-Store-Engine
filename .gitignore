@@ -1,0 +1,29 @@
+# Official pack rules: keep raw data, root model cache, and virtual environments out of git/zip
+# Required datasets and trained model
+# data/
+# /models/
+!/models/
+!/models/vos_classifier.joblib.env
+.venv/
+venv/
+node_modules/
+.vos_auth.json
+.streamlit/secrets.toml
+
+# Python & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# Original reference pack & archives
+R5_Voice_of_Store_Enginee/
+*.zip
+*.docx
+*.pdf
+
+# Do NOT ignore submission outputs!
+!submission/
+!submission/*.csv
+!submission/*.txt
